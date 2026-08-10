@@ -5,7 +5,8 @@ from pendulum import datetime
     dag_id="first_schedule_dag",
     start_date=datetime(year=2023, month=1, day=1, tz="UTC"),
     schedule="@daily",
-    is_paused_upon_creation=False
+    is_paused_upon_creation=False,
+    catchup=True
 )
 def first_schedule_dag():
 
