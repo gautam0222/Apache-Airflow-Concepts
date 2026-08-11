@@ -144,7 +144,3 @@ This README describes the repository as it currently stands. A few files are int
 - The asset URIs currently omit a leading slash (`opt/airflow/...`). If these are intended as container file paths, use `/opt/airflow/...` consistently. Consider using an external durable storage location for real data assets.
 - `main.py` is only a minimal Python entry point and is separate from the Airflow DAGs.
 - The provided Docker Compose file exposes PostgreSQL on port `5432` for local inspection. Do not expose development credentials or this service publicly.
-
-## License
-
-No project-specific license has been added yet. Add a `LICENSE` file before publishing if you want to define how others may use this repository.
